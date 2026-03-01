@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>empoule</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="flex flex-col items-center justify-center gap-10 h-screen bg-black">
+    <img src="/img/image.png" alt="empoule eteint" id="change">
+    <div>
+        <button id="on" class="bg-green-500 text-white px-4 py-2 rounded m-2" onclick="allumer()">Allumé</button>
+        <button id="off" class="bg-red-500 text-white px-4 py-2 rounded m-2" onclick="eteindre()">Eteindre</button>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
